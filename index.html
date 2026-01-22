@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Taller de Modista especializado en rediseño, confección personalizada y reparaciones de prendas.">
+    <title>Marlette Modista</title>
+
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- font awesome icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+    <!-- favicon -->
+     <link rel="apple-touch-icon" sizes="180x180" href="../marlette-modista/assets/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../marlette-modista/assets/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="../marlette-modista/assets/favicon/favicon-16x16.png">
+<link rel="manifest" href="../marlette-modista/assets/favicon/site.webmanifest">
+</head>
+<body>
+<header id="site-header" class="header">
+  <div class="header__logo">
+    <a href="#" class="logo" aria-label="Inicio">
+      <span class="logo__text">Modista</span>
+    </a>
+  </div>
+
+  <!-- Desktop Navigation -->
+  <nav id="main-nav" class="nav nav--desktop" aria-label="Menú principal">
+    <ul class="nav__list">
+      <li class="nav__item"><a href="#" class="nav__link">Inicio</a></li>
+      <li class="nav__item"><a href="#servicios" class="nav__link">Servicios</a></li>
+      <li class="nav__item"><a href="#acerca" class="nav__link">Acerca</a></li>
+      <li class="nav__item"><a href="#galeria" class="nav__link">Galería</a></li>
+      <li class="nav__item"><a href="#testimonios" class="nav__link">Testimonios</a></li>
+      <li class="nav__item"><a href="#contacto" class="nav__link" id="contacto-style">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Mobile Hamburger -->
+  <button class="nav__toggle" aria-controls="mobile-nav" aria-expanded="false" aria-label="Abrir menú">
+    <span class="hamburger"></span>
+    <span class="hamburger"></span>
+    <span class="hamburger"></span>
+  </button>
+
+  <!-- Mobile Navigation -->
+  <nav id="mobile-nav" class="nav nav--mobile" aria-label="Menú móvil">
+    <ul class="nav__list">
+      <li class="nav__item"><a href="/" class="nav__link">Inicio</a></li>
+      <li class="nav__item"><a href="/servicios" class="nav__link">Servicios</a></li>
+      <li class="nav__item"><a href="/acerca" class="nav__link">Acerca</a></li>
+      <li class="nav__item"><a href="/galeria" class="nav__link">Galería</a></li>
+      <li class="nav__item"><a href="/testimonios" class="nav__link">Testimonios</a></li>
+      <li class="nav__item"><a href="/contacto" class="nav__link">Contacto</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+    <main>
+  <section class="hero">
+    <figure class="hero__image">
+      <img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1769096706/main-hero-image_mdywif.jpg" alt="Ejemplo de diseño artesanal de moda" class="hero__img" />
+    </figure>
+
+    <div class="hero__content">
+      <h1 class="hero__title">Donde el Estilo Encuentra la Artesanía</h1>
+      <p class="hero__description">
+        Experta en rediseño, confección personalizada y reparaciones meticulosas para dar vida a tus sueños de moda
+      <div class="hero__cta">
+        <a href="#contacto" class="button-primary">Reserva Consulta</a>
+        <a href="#servicios" class="button-secondary">Explorar Servicios</a>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+
+  <section id="servicios" class="services">
+  <header class="services__header">
+    <h2 class="services__title">Servicios</h2>
+    <p class="services__intro">
+      Combinando artesanía tradicional con sensibilidad de diseño moderno para entregar resultados excepcionales
+    </p>
+  </header>
+
+ <div class="service-grid">
+  <article class="service-card">
+    <div class="service-card__icon">
+      <i class="fas fa-cut" aria-hidden="true"></i>
+    </div>
+    <h3 class="service-card__title">Rediseño</h3>
+    <p class="service-card__description">
+      Transforma tus prendas existentes en piezas frescas y modernas que reflejen tu estilo personal. 
+      Desde pequeñas actualizaciones hasta reimaginaciones completas.
+    </p>
+    <ul class="service-card__list">
+      <li>Actualización de estilo</li>
+      <li>Ajuste de talla</li>
+      <li>Embellecimientos</li>
+      <li>Modernización</li>
+    </ul>
+  </article>
+
+  <article class="service-card">
+    <div class="service-card__icon">
+      <i class="fas fa-ruler-combined" aria-hidden="true"></i>
+    </div>
+    <h3 class="service-card__title">Confección Personalizada</h3>
+    <p class="service-card__description">
+      Dale vida a tu visión con prendas a medida elaboradas según tus especificaciones exactas. 
+      Cada puntada hecha con precisión y cuidado.
+    </p>
+    <ul class="service-card__list">
+      <li>Vestidos a medida</li>
+      <li>Ropa formal</li>
+      <li>Prendas cotidianas</li>
+      <li>Diseños únicos</li>
+    </ul>
+  </article>
+
+  <article class="service-card">
+    <div class="service-card__icon">
+      <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+    </div>
+    <h3 class="service-card__title">Reparaciones</h3>
+    <p class="service-card__description">
+      Reparaciones expertas para extender la vida de tus piezas favoritas. 
+      Desde dobladillos simples hasta alteraciones complejas, manejamos todo.
+    </p>
+    <ul class="service-card__list">
+      <li>Dobladillos</li>
+      <li>Alteraciones</li>
+      <li>Cambio de cierres</li>
+      <li>Reparación de daños</li>
+    </ul>
+  </article>
+</div>
+
+</section>
+
+
+
+<section id="acerca" class="about">
+  <div class="about__content">
+    <h2 class="about__title">Acerca de mi taller</h2>
+    <p class="about__description">
+    Con más de 15 años de experiencia en la industria de la moda, nuestro taller combina técnicas tradicionales de costura con innovación de diseño contemporáneo.
+    Cada prenda que pasa por nuestras manos recibe una atención meticulosa al detalle. Creemos que la ropa no solo debe quedar perfecta, sino también expresar tu personalidad y estilo únicos.
+    Ya sea que busques darle nueva vida a una pieza querida, crear algo completamente único, o simplemente necesites alteraciones expertas, estamos aquí para hacer realidad tu visión.
+  </p>
+
+  <div class="statistics">
+    <article class="stat-card">
+      <h3 class="stat-card__number">15+</h3>
+      <p class="stat-card__label">Años de experiencia</p>
+    </article>
+
+    <article class="stat-card">
+      <h3 class="stat-card__number">500+</h3>
+      <p class="stat-card__label">Clientes satisfechos</p>
+    </article>
+
+    <article class="stat-card">
+      <h3 class="stat-card__number">1000+</h3>
+      <p class="stat-card__label">Proyectos completados</p>
+    </article>
+  </div>
+  </div>
+  <div class="images-group">
+    <figure class="images-group__item">
+      <img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1769096706/item-1_zsuzsu.jpg" alt="Trabajo en proceso" />
+    </figure>
+    <figure class="images-group__item">
+      <img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1769096705/item-2_tqaeqm.jpg" alt="Detalle de costura" />
+    </figure>
+    <figure class="images-group__item">
+      <img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1769096705/item-3_qaetta.jpg" alt="Diseño terminado" />
+    </figure>
+    <figure class="images-group__item">
+      <img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1769096705/item-4_z1v8sm.jpg" alt="Selección de textiles" />
+    </figure>
+  </div>
+</section>
+
+
+
+
+<section id="galeria" class="gallery-section">
+  <header class="gallery__header">
+    <h2 class="gallery__title">Mis Trabajos</h2>
+    <p class="gallery__intro">
+      Una muestra de mis proyectos recientes y las transformaciones que he creado
+    </p>
+  </header>
+
+  <div class="gallery">
+    <figure class="gallery-item">
+      <img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1769096706/modista-image-1_gs8jj9.jpg" alt="Vestido de noche rediseñado" class="gallery-item__img" />
+      <figcaption>
+        <h3 class="gallery-item__category">Rediseño</h3>
+        <h4 class="gallery-item__title">Rediseño de vestido de noche</h4>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item">
+      <img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1769096705/modista-image-2_zh47ln.jpg" alt="Vestido de novia personalizado" class="gallery-item__img" />
+      <figcaption>
+        <h3 class="gallery-item__category">Confección</h3>
+        <h4 class="gallery-item__title">Vestido de novia personalizado</h4>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item">
+      <img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1769096705/modista-image-3_eb99di.jpg" alt="Restauración vintage" class="gallery-item__img" />
+      <figcaption>
+        <h3 class="gallery-item__category">Reparación</h3>
+        <h4 class="gallery-item__title">Reparación y Restauración vintage</h4>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item">
+      <img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1769096706/modista-image-4_l8pcvg.jpg" alt="Sastrería moderna" class="gallery-item__img" />
+      <figcaption>
+        <h3 class="gallery-item__category">Confección</h3>
+        <h4 class="gallery-item__title">Sastrería Moderna</h4>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item">
+      <img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1769096706/modista-image-5_zvwbh9.jpg" alt="Selección de textiles" class="gallery-item__img" />
+      <figcaption>
+        <h3 class="gallery-item__category">Confección</h3>
+        <h4 class="gallery-item__title">Selección de Textiles</h4>
+      </figcaption>
+    </figure>
+
+    <figure class="gallery-item">
+      <img src="https://res.cloudinary.com/dolmulmgp/image/upload/v1769096706/modista-image-6_sz4kcm.jpg" alt="Trabajo de detalle" class="gallery-item__img" />
+      <figcaption>
+        <h3 class="gallery-item__category">Rediseño</h3>
+        <h4 class="gallery-item__title">Trabajo de Detalle</h4>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+
+
+   <section id="testimonios" class="testimonials">
+  <header class="testimonials__header">
+    <h2 class="testimonials__title">Testimonios de Clientes</h2>
+    <p class="testimonials__intro">
+      No solo tomes mi palabra — escucha lo que mis clientes tienen para decir
+    </p>
+  </header>
+
+  <div class="testimonial-grid">
+    <article class="testimonial-card">
+      <p class="testimonial-card__quote">
+        "¡Trabajo absolutamente impresionante! Mi vestido de novia superó mis sueños más salvajes. 
+        La atención al detalle y la artesanía fueron excepcionales."
+      </p>
+      <h5 class="testimonial-card__author">Maria Gonzales</h5>
+      <h6 class="testimonial-card__context">Vestido de Novia Personalizado</h6>
+    </article>
+
+    <article class="testimonial-card">
+      <p class="testimonial-card__quote">
+        "He venido aquí durante años para todas mis necesidades de sastrería. 
+        La calidad es consistentemente excelente y el servicio siempre es amable y profesional."
+      </p>
+      <h5 class="testimonial-card__author">Carlos Rodriguez</h5>
+      <h6 class="testimonial-card__context">Alteraciones de traje</h6>
+    </article>
+
+    <article class="testimonial-card">
+      <p class="testimonial-card__quote">
+        "Transformaron el vestido vintage de mi abuela en algo que realmente puedo usar. 
+        Es perfecto — moderno pero aún honra la pieza original."
+      </p>
+      <h5 class="testimonial-card__author">Ana Torres</h5>
+      <h6 class="testimonial-card__context">Rediseño de Vestido Vintage</h6>
+    </article>
+  </div>
+</section>
+
+
+
+<section id="contacto" class="contact">
+  <header class="contact__header">
+    <h2 class="contact__title">Ponte en Contacto</h2>
+    <p class="contact__intro">
+      ¿Lista para comenzar tu proyecto? Contáctanos para una consulta
+    </p>
+  </header>
+
+  <div class="contact__body">
+    
+    <form class="contact__form" action="" method="post">
+      <h3 class="contact__form-title">Envíanos tu mensaje</h3>
+      <p class="contact__form-intro">
+        Completa el formulario y te responderé en 24 horas
+      </p>
+
+      <div class="form-group">
+        <label for="nombre">Nombre Completo</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Nombre Completo" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Correo Electrónico</label>
+        <input type="email" id="email" name="email" placeholder="Correo Electrónico" required>
+      </div>
+
+      <div class="form-group">
+        <label for="telefono">Número de Teléfono</label>
+        <input type="tel" id="telefono" name="telefono" placeholder="Número de Teléfono">
+      </div>
+
+      <div class="form-group">
+        <label for="servicio">Servicio de Interés</label>
+        <input type="text" id="servicio" name="servicio" placeholder="Servicio de Interés">
+      </div>
+
+      <div class="form-group">
+        <label for="mensaje">Cuéntame sobre tu proyecto</label>
+        <textarea id="mensaje" name="mensaje" placeholder="Cuéntame sobre tu proyecto"></textarea>
+      </div>
+
+      <button type="submit" class="btn btn--primary">Enviar Mensaje</button>
+    </form>
+
+    <div class="contact-grid">
+      <article class="contact-card">
+        <h3 class="contact-card__title">Visita Mi Taller</h3>
+        <p>Calle 123</p>
+        <p>Villa Mercedes, San Luis</p>
+      </article>
+
+      <article class="contact-card">
+        <h3 class="contact-card__title">Llámame</h3>
+        <p>+54 1234 5678</p>
+      </article>
+
+      <article class="contact-card">
+        <h3 class="contact-card__title">Escríbeme</h3>
+        <p>modista-modas@gmail.com</p>
+      </article>
+
+      <article class="contact-card">
+        <h3 class="contact-card__title">Horario de Atención</h3>
+        <ul>
+          <li>Lunes a Viernes: 9am - 6pm</li>
+          <li>Sábado: 10am - 2pm</li>
+          <li>Domingo: Cerrado</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+
+
+
+ <footer>
+  <div class="footer__brand">
+    <a href="#" class="footer__logo">Modista</a>
+    <p class="footer__tagline">
+      Creando prendas excepcionales con pasión y precisión desde 2010.
+    </p>
+  </div>
+
+  <section class="footer__links">
+    <h3 class="footer__heading">Enlaces Rápidos</h3>
+    <nav aria-label="Enlaces rápidos">
+      <ul class="footer__nav">
+        <li><a href="#">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#acerca">Acerca</a></li>
+        <li><a href="#galeria">Galería</a></li>
+      </ul>
+    </nav>
+  </section>
+
+  <section class="footer__services">
+    <h3 class="footer__heading">Servicios</h3>
+    <ul class="footer__list">
+      <li>Rediseño</li>
+      <li>Confección Personalizada</li>
+      <li>Restauración y Alteraciones</li>
+      <li>Consultorías</li>
+    </ul>
+  </section>
+
+  <section class="footer__socials">
+    <h3 class="footer__heading">Sígueme en mis redes</h3>
+    <ul class="footer__social-list">
+  <li><a href="https://www.facebook.com/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a></li>
+  <li><a href="https://www.instagram.com/" aria-label="Instagram"><i class="fab fa-instagram"></i></a></li>
+  <li><a href="https://x.com/" aria-label="X"><i class="fab fa-x-twitter"></i></a></li>
+</ul>
+
+  </section>
+
+  <hr class="footer__divider">
+
+  <p class="footer__copy">&copy; 2025 Modista. Todos los derechos reservados.</p>
+  <p class="footer__credit">Desarrollado por <a href="https://josealfonzo92.github.io/zonofal/index.html" target="_blank">Zonofal</a></p>
+</footer>
+
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
