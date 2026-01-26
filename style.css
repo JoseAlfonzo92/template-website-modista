@@ -6,10 +6,10 @@
   --color-background-black: hsl(0, 0%, 0%);   
   --color-text-black: hsl(0, 0%, 20%);        
   --color-text-white: hsl(0, 0%, 100%);       
-  --color-logo: hsl(340, 89%, 76%);      
-  --color-link: hsl(340, 70%, 75%);      
+  --color-logo: hsl(340, 89%, 46%);      
+  --color-link: hsl(340, 70%, 55%);      
   --color-footer-background: hsl(236, 79%, 13%); 
-  --color-link-hover: hsl(340, 70%, 65%);
+  --color-link-hover: hsl(340, 70%, 80%);
 }
 
 *{
